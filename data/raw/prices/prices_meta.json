@@ -1,5 +1,5 @@
 {
-  "updated_at": "20261204T131134Z",
+  "updated_at": "20261207T093629Z",
   "tickers": [
     "6367.T",
     "6503.T",
@@ -20,8 +20,8 @@
     "VWAGY",
     "XOM"
   ],
-  "total_rows": 7067,
+  "total_rows": 7079,
   "date_min": "2024-01-02",
-  "date_max": "2026-12-03",
+  "date_max": "2026-12-04",
   "yfinance_version": "1.8.0"
 }
